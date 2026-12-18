@@ -10,3 +10,4 @@ results/
 *.zip
 *.pth
 *.pt
+worldmodel/data/
