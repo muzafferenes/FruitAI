@@ -1,0 +1,11 @@
+# Python 3.10; install PyTorch separately for CUDA support (see README).
+torch==2.7.1
+stable-baselines3==2.6.0
+gymnasium==1.1.1
+pygame==2.6.1
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.10.3
+scipy==1.15.2
+streamlit==1.52.2
+plotly==6.5.0

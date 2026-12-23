@@ -1,0 +1,250 @@
+{
+  "checkpoint": "results\\wm_mpc\\wm_full1m\\best.pt",
+  "checkpoint_iteration": 19000,
+  "trained_max_horizon": 16,
+  "windows": 6000,
+  "thresholds": {
+    "max_y_mae": 6.0,
+    "min_pr_auc": 0.9,
+    "max_ece": 0.05,
+    "max_phantom": 0.02,
+    "max_spawn_mae": 1.0
+  },
+  "report": {
+    "1": {
+      "alive_objects": 8621,
+      "object_y_mae": 0.038181450217962265,
+      "object_y_mae_constant_velocity": 5.74793148189201e-06,
+      "player_x_mae": 0.039205461740493774,
+      "fruit_caught": {
+        "positives": 170,
+        "pr_auc": 0.9996629416690838,
+        "ece": 0.001525686960083527,
+        "brier": 0.0009635947644710541
+      },
+      "trash_caught": {
+        "positives": 71,
+        "pr_auc": 0.9996141230947329,
+        "ece": 0.00041132279329249906,
+        "brier": 0.0002654868003446609
+      },
+      "exited": {
+        "positives": 608,
+        "pr_auc": 1.0,
+        "ece": 0.000323834033413755,
+        "brier": 9.970169776352122e-05
+      },
+      "phantom_catch_mass": 1.748315207883433e-11,
+      "phantom_alive_mass": 0.002160899108275771,
+      "resolved_fraction": 0.08965153247117996,
+      "spawn_count_mae": 1.0416666555101983e-05,
+      "spawn_count_bias": -1.0416666555101983e-05,
+      "beyond_training": false,
+      "failed_checks": [],
+      "not_measurable": [],
+      "status": "ok"
+    },
+    "2": {
+      "alive_objects": 7771,
+      "object_y_mae": 0.07080239057540894,
+      "object_y_mae_constant_velocity": 6.140037839941215e-06,
+      "player_x_mae": 0.04902701824903488,
+      "fruit_caught": {
+        "positives": 345,
+        "pr_auc": 0.9998755957171094,
+        "ece": 0.0018947672182649876,
+        "brier": 0.0014620049623772502
+      },
+      "trash_caught": {
+        "positives": 138,
+        "pr_auc": 0.9993874767056805,
+        "ece": 0.0007354866654212856,
+        "brier": 0.0005609962972812355
+      },
+      "exited": {
+        "positives": 1216,
+        "pr_auc": 0.999966355861967,
+        "ece": 0.0007052894762684211,
+        "brier": 0.0006248006829991937
+      },
+      "phantom_catch_mass": 0.002149567473679781,
+      "phantom_alive_mass": 0.001931578852236271,
+      "resolved_fraction": 0.17940865457057953,
+      "spawn_count_mae": 1.0416666555101983e-05,
+      "spawn_count_bias": 1.0416666555101983e-05,
+      "beyond_training": false,
+      "failed_checks": [],
+      "not_measurable": [],
+      "status": "ok"
+    },
+    "4": {
+      "alive_objects": 5932,
+      "object_y_mae": 0.11932561546564102,
+      "object_y_mae_constant_velocity": 7.045486199785955e-06,
+      "player_x_mae": 0.07450591772794724,
+      "fruit_caught": {
+        "positives": 700,
+        "pr_auc": 0.9998538811489581,
+        "ece": 0.0034185764489090284,
+        "brier": 0.002717775059863925
+      },
+      "trash_caught": {
+        "positives": 298,
+        "pr_auc": 0.9994855553344839,
+        "ece": 0.0009975995606427432,
+        "brier": 0.0009856539545580745
+      },
+      "exited": {
+        "positives": 2540,
+        "pr_auc": 0.9999727548876333,
+        "ece": 0.0013446429630498218,
+        "brier": 0.0012764321872964501
+      },
+      "phantom_catch_mass": 0.003394132247194648,
+      "phantom_alive_mass": 0.0009610024862922728,
+      "resolved_fraction": 0.3736008405685425,
+      "spawn_count_mae": 4.166666622040793e-05,
+      "spawn_count_bias": -4.166666622040793e-05,
+      "beyond_training": false,
+      "failed_checks": [],
+      "not_measurable": [],
+      "status": "ok"
+    },
+    "8": {
+      "alive_objects": 2551,
+      "object_y_mae": 0.1519053727388382,
+      "object_y_mae_constant_velocity": 8.439887096756138e-06,
+      "player_x_mae": 0.11159936338663101,
+      "fruit_caught": {
+        "positives": 1379,
+        "pr_auc": 0.9999292387375052,
+        "ece": 0.0043036441471506984,
+        "brier": 0.0034910906106233597
+      },
+      "trash_caught": {
+        "positives": 551,
+        "pr_auc": 0.999474800697941,
+        "ece": 0.001950689710924574,
+        "brier": 0.0017153779044747353
+      },
+      "exited": {
+        "positives": 4989,
+        "pr_auc": 0.9999746795879972,
+        "ece": 0.0020262774428915077,
+        "brier": 0.0021623093634843826
+      },
+      "phantom_catch_mass": 0.003537355689331889,
+      "phantom_alive_mass": 0.00022426206851378083,
+      "resolved_fraction": 0.7306230068206787,
+      "spawn_count_mae": 6.25000029685907e-05,
+      "spawn_count_bias": -6.25000029685907e-05,
+      "beyond_training": false,
+      "failed_checks": [],
+      "not_measurable": [],
+      "status": "ok"
+    },
+    "16": {
+      "alive_objects": 205,
+      "object_y_mae": 0.32916975021362305,
+      "object_y_mae_constant_velocity": 8.783107659837697e-06,
+      "player_x_mae": 0.16950853168964386,
+      "fruit_caught": {
+        "positives": 1949,
+        "pr_auc": 0.999938862140695,
+        "ece": 0.00566886572020108,
+        "brier": 0.004546517506241798
+      },
+      "trash_caught": {
+        "positives": 645,
+        "pr_auc": 0.9995745029829064,
+        "ece": 0.0021598566947398606,
+        "brier": 0.0020161985885351896
+      },
+      "exited": {
+        "positives": 6671,
+        "pr_auc": 0.9999806496951078,
+        "ece": 0.0028752003162690783,
+        "brier": 0.0028509849216789007
+      },
+      "phantom_catch_mass": 0.004315986763685942,
+      "phantom_alive_mass": 2.914923788921442e-05,
+      "resolved_fraction": 0.9783526659011841,
+      "spawn_count_mae": 0.00016666666488163173,
+      "spawn_count_bias": 2.0833333110203966e-05,
+      "beyond_training": false,
+      "failed_checks": [],
+      "not_measurable": [],
+      "status": "ok"
+    },
+    "24": {
+      "alive_objects": 6,
+      "object_y_mae": 0.4954020082950592,
+      "object_y_mae_constant_velocity": 2.0345052689663135e-05,
+      "player_x_mae": 0.2102523148059845,
+      "fruit_caught": {
+        "positives": 1979,
+        "pr_auc": 0.9999427476734302,
+        "ece": 0.005696676820910243,
+        "brier": 0.004542645066976547
+      },
+      "trash_caught": {
+        "positives": 650,
+        "pr_auc": 0.9995809736754656,
+        "ece": 0.0021584706161025835,
+        "brier": 0.0020162046421319246
+      },
+      "exited": {
+        "positives": 6835,
+        "pr_auc": 0.999981572188822,
+        "ece": 0.0028871236928471105,
+        "brier": 0.002849369775503874
+      },
+      "phantom_catch_mass": 0.004213735926896334,
+      "phantom_alive_mass": 7.2125560732216876e-12,
+      "resolved_fraction": 0.9993664026260376,
+      "spawn_count_mae": 0.0001979166700039059,
+      "spawn_count_bias": 5.208333459449932e-05,
+      "beyond_training": true,
+      "failed_checks": [],
+      "not_measurable": [],
+      "status": "ok"
+    },
+    "32": {
+      "alive_objects": 0,
+      "object_y_mae": null,
+      "object_y_mae_constant_velocity": null,
+      "player_x_mae": 0.24323076009750366,
+      "fruit_caught": {
+        "positives": 1979,
+        "pr_auc": 0.9999427476734302,
+        "ece": 0.005696676820910243,
+        "brier": 0.004542645066976547
+      },
+      "trash_caught": {
+        "positives": 650,
+        "pr_auc": 0.9995809736754656,
+        "ece": 0.0021584706161025835,
+        "brier": 0.0020162046421319246
+      },
+      "exited": {
+        "positives": 6841,
+        "pr_auc": 0.9999816044606199,
+        "ece": 0.0028871159777013058,
+        "brier": 0.002849369775503874
+      },
+      "phantom_catch_mass": 0.0042100404389202595,
+      "phantom_alive_mass": 0.0,
+      "resolved_fraction": 1.0,
+      "spawn_count_mae": 0.0018229166744276881,
+      "spawn_count_bias": 0.0013437500456348062,
+      "beyond_training": true,
+      "failed_checks": [],
+      "not_measurable": [
+        "y_mae"
+      ],
+      "status": "ok"
+    }
+  },
+  "max_valid_horizon": 32,
+  "note": "Pencereler en az max(horizons) adim kalan oyunlardan secilir; bu, oyunun erken bittigi durumlari disarida birakir."
+}

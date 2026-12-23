@@ -11,3 +11,5 @@ results/
 *.pth
 *.pt
 worldmodel/data/
+
+graph_data/
